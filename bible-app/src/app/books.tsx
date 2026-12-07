@@ -25,7 +25,7 @@ export default function BooksScreen() {
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'bottom', 'left', 'right']}>
-      <ScreenHeader title="어느 책을 볼까요?" />
+      <ScreenHeader title="책 고르기" />
       <View style={styles.tabs}>
         <BigButton label="구약" variant={newTestament ? 'outline' : 'primary'} onPress={() => setNewTestament(false)} style={styles.tab} />
         <BigButton label="신약" variant={newTestament ? 'primary' : 'outline'} onPress={() => setNewTestament(true)} style={styles.tab} />
